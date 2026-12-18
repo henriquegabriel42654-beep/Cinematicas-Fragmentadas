@@ -1,0 +1,50 @@
+{
+  "_ajuda": [
+    "Cenas de abertura dos bosses. Depois de editar, use /cinematica recarregar (operador).",
+    "entidade: id do boss. raio: distancia em blocos que dispara a cena. duracao: em ticks (20 ticks = 1 segundo).",
+    "exigirVisao: so dispara se o jogador enxergar o boss. criativoTambem (aqui em cima): dispara tambem em modo criativo.",
+    "referencia 'jogador': a 'frente' aponta do boss para o jogador (a camera fica no lado aberto da arena). 'boss': para onde o boss olha.",
+    "quadros: posicao e olhar sao [direita, cima, frente] a partir dos pes do boss. Com escalaPelaAltura, 1 = altura do boss.",
+    "quadro com jogador: true comeca na visao do jogador. suavizar: nenhum, saida, chegada ou ambos (a camera desacelera ali).",
+    "sons: tempo, som (id), volume, tom. tremores: tempo, duracao, forca. fov: 0 usa o do jogador.",
+    "Comandos: /cinematica tocar <boss>, /cinematica resetar [raio], /cinematica recarregar, /cinematica parar."
+  ],
+  "criativoTambem": false,
+  "cenas": [
+    {
+      "id": "wroughtnaut",
+      "entidade": "mowziesmobs:ferrous_wroughtnaut",
+      "raio": 14,
+      "duracao": 150,
+      "exigirVisao": true,
+      "referencia": "jogador",
+      "escalaPelaAltura": true,
+      "fov": 55,
+      "titulo": {
+        "tempo": 95,
+        "duracao": 55,
+        "sobretitulo": "Fragmento de Ferro",
+        "nome": "Ferrous Wroughtnaut",
+        "subtitulo": "O Guardião da Câmara de Ferro",
+        "cor": "#C9CED6"
+      },
+      "quadros": [
+        { "tempo": 0, "jogador": true, "suavizar": "saida" },
+        { "tempo": 35, "posicao": [1.6, 0.35, 2.4], "olhar": [0, 0.5, 0] },
+        { "tempo": 80, "posicao": [-1.1, 0.2, 1.4], "olhar": [0, 0.75, 0] },
+        { "tempo": 105, "posicao": [0, 0.8, 1.15], "olhar": [0, 0.82, 0], "suavizar": "chegada" },
+        { "tempo": 150, "posicao": [0, 0.85, 0.95], "olhar": [0, 0.85, 0] }
+      ],
+      "sons": [
+        { "tempo": 0, "som": "mowziesmobs:wroughtnaut.creak", "volume": 1.2, "tom": 0.7 },
+        { "tempo": 60, "som": "mowziesmobs:wroughtnaut.creak", "volume": 1.5, "tom": 0.9 },
+        { "tempo": 95, "som": "mowziesmobs:wroughtnaut.scream", "volume": 2.0, "tom": 1.0 },
+        { "tempo": 97, "som": "mowziesmobs:wroughtnaut.axe_land", "volume": 1.5, "tom": 0.8 }
+      ],
+      "tremores": [
+        { "tempo": 60, "duracao": 10, "forca": 0.6 },
+        { "tempo": 95, "duracao": 25, "forca": 2.5 }
+      ]
+    }
+  ]
+}
