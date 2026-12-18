@@ -1,3 +1,7 @@
+# Cinemáticas Fragmentadas 0.1.1
+
+- Tirado do jar o mod de exemplo que veio do modelo do repositório (podia dar erro ao abrir o jogo). Nada mudou nas cenas.
+
 # Cinemáticas Fragmentadas 0.1.0
 
 Primeira versão.
